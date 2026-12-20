@@ -1,0 +1,21 @@
+[project]
+name = "peticiones"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Erick Tucto", email = "erick@ericktucto.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "requests>=2.34.2",
+    "tkinter-kit>=0.1.1",
+]
+
+[project.scripts]
+peticiones = "peticiones:main"
+inicio = "peticiones:start"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
